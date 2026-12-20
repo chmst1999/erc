@@ -15,7 +15,7 @@ import numpy as np
 
 SEASON = int(sys.argv[1]) if len(sys.argv) > 1 else 2026
 MIN_GAMES = 3
-CAP = 21
+CAP = 17
 URL = (
     "https://github.com/sportsdataverse/sportsdataverse-data/"
     f"releases/download/cfb_schedules/cfb_schedules_{SEASON}.csv.gz"
